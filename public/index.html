@@ -172,6 +172,7 @@ $("csv").onclick = async () => {
 };
 drawStages();
 fetch("/api/config").then(r => r.json()).then(c => { cfg = c; modeNote(); }).catch(modeNote);
+if (new URLSearchParams(location.search).has("run")) run();  // ?run starts the recorded demo on load
 </script>
 </body>
 </html>
