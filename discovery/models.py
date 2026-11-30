@@ -1,6 +1,6 @@
 """Data contracts shared by the pipeline, the API and the exports."""
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, computed_field
 
 
 class Post(BaseModel):
@@ -32,6 +32,7 @@ class Commenter(BaseModel):
     headline: str | None = None
     comments: list[CommentEdge]
 
+    @computed_field
     @property
     def post_urls(self) -> list[str]:
         return list(dict.fromkeys(c.post_url for c in self.comments))
