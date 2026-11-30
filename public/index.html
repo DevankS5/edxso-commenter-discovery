@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDXSO · LinkedIn Commenter Discovery</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#14172b;--mute:#5d6280;--line:#e4e6f0;--brand:#3b4bdb;--brand-soft:#eef0ff;--ok:#18865a;--warn:#b25b00;--bad:#c0392b;
+--r-card:18px;--r-ctl:12px;--r-chip:999px;--shadow:0 1px 2px rgba(20,23,43,.04),0 8px 24px rgba(20,23,43,.06)}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}h2{font-size:18px;margin:0 0 12px}.sub{color:var(--mute);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:20px;margin-bottom:18px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.field{display:flex;flex-direction:column;gap:6px;flex:1;min-width:200px}
+label{font-size:12px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+input,select,textarea{font:inherit;padding:11px 13px;border:1px solid var(--line);border-radius:var(--r-ctl);background:#fff;color:var(--ink)}
+textarea{min-height:92px;resize:vertical;width:100%}input:focus,select:focus,textarea:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+button{font:inherit;font-weight:600;padding:11px 20px;border-radius:var(--r-ctl);border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer}
+button.ghost{background:#fff;color:var(--brand)}button:disabled{opacity:.5;cursor:default}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.stages{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.stage{border:1px solid var(--line);border-radius:var(--r-ctl);padding:10px;font-size:13px;background:#fff}
+.stage b{display:block;font-size:12px;color:var(--mute)}.stage.run{border-color:var(--brand);background:var(--brand-soft)}.stage.done{border-color:#bfe5d2;background:#f0faf5}.stage.fail{border-color:#f0c4be;background:#fdf2f0}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.post{border:1px solid var(--line);border-radius:14px;padding:12px;font-size:13px;display:flex;flex-direction:column;gap:6px}
+.post .meta{color:var(--mute);font-size:12px}.post p{margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}th{text-align:left;font-size:12px;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}
+.rank{font-weight:700;color:var(--mute)}.name{font-weight:600}.small{font-size:12px;color:var(--mute)}
+.chip{display:inline-block;font-size:11px;padding:2px 9px;border-radius:var(--r-chip);background:var(--brand-soft);color:var(--brand);margin:2px 4px 2px 0}
+.score{font-weight:700;font-size:16px}.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:4px 0;width:90px}.bar i{display:block;height:100%;border-radius:99px}
+.toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}
+.warn{background:#fff7ec;border:1px solid #f3d4ad;color:var(--warn);border-radius:var(--r-ctl);padding:10px 12px;font-size:13px;margin-bottom:12px}
+.err{background:#fdf2f0;border:1px solid #f0c4be;color:var(--bad);border-radius:var(--r-ctl);padding:10px 12px;font-size:14px}
+details{font-size:14px}summary{cursor:pointer;font-weight:600}.hidden{display:none}
+@media (max-width:760px){.stages{grid-template-columns:repeat(3,1fr)}td:nth-child(3),th:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>LinkedIn Commenter Discovery</h1>
+  <p class="sub">Phrase → 5 recent LinkedIn posts → everyone who commented → AI-ranked by relevance to EDXSO's school-network outreach.</p>
+
+  <section class="card">
+    <div class="row">
+      <div class="field" style="flex:2"><label for="phrase">Search phrase</label><input id="phrase" value="K12 B2B Sales" maxlength="100"></div>
+      <div class="field"><label for="mode">Data source</label>
+        <select id="mode">
+          <option value="recorded">Recorded live run (30 Nov 2026)</option>
+          <option value="live">Live: HarvestAPI via Firecrawl</option>
+          <option value="supplied">Live: my own post URLs</option>
+        </select></div>
+      <button id="go">Run pipeline</button>
+    </div>
+    <div id="urlbox" class="hidden" style="margin-top:12px"><label for="urls">Post URLs, one per line (max 5)</label><textarea id="urls" placeholder="https://www.linkedin.com/posts/..."></textarea></div>
+    <p class="note" id="modenote"></p>
+  </section>
+
+  <section class="card"><div class="stages" id="stages"></div></section>
+  <div id="error" class="err hidden"></div>
+
+  <section class="card hidden" id="postsCard"><h2>Stage 2 · Posts</h2><p class="small" id="provider"></p><div class="posts" id="posts"></div></section>
+
+  <section class="card hidden" id="resultsCard">
+    <div class="toolbar"><h2 style="margin:0">Stages 3-6 · Ranked commenters</h2>
+      <div><button class="ghost" id="csv">Download CSV</button> <button class="ghost" id="json">Download JSON</button></div></div>
+    <p class="small" id="stats"></p><div id="warnings"></div>
+    <table><thead><tr><th>#</th><th>Person</th><th>Role · organisation · location</th><th>School-ecosystem indicators</th><th>Score</th><th>Why</th><th>Commented on</th></tr></thead><tbody id="rows"></tbody></table>
+  </section>
+
+  <section class="card"><details><summary>How ranking works, and what this tool will not do</summary>
+    <p><b>Data access.</b> LinkedIn has no public API for phrase search or comment retrieval. Live mode calls HarvestAPI's LinkedIn endpoints through Firecrawl Alexandria, a licensed third-party data API; this app never logs in to LinkedIn, uses cookies, solves CAPTCHAs or scrapes pages. "Recorded live run" replays exactly what that provider returned for "K12 B2B Sales" on 30 Nov 2026, so the app can be graded without a paid key. "My own post URLs" fetches comments for posts you supply.</p>
+    <p><b>Post choice.</b> The provider matches the phrase and sorts by date; the tool takes the 5 most recent posts that have at least one comment (a post with no comments cannot yield a commenter).</p>
+    <p><b>Ranking.</b> Score = 0.65 × LLM rubric score + 0.25 × embedding score + 0.10 × engagement, re-weighted if a signal is unavailable. The LLM (Groq gpt-oss-120b, Gemini fallback) reads each person's headline and comments against a written rubric for EDXSO's target personas, extracts role, organisation and location only when stated, and explains its score. The embedding score is the Gemini-embedding similarity of the person's own words to five target-persona descriptions minus their similarity to non-target descriptions (generic tech sales, job seekers, corporate recruiters). Engagement rewards commenting on several of the five posts or writing a substantive comment. No keyword matching decides a rank.</p>
+    <p><b>Personal data.</b> Stored per person: name, profile URL, headline, comment text with emails and phone numbers removed, and the post each comment was on. No photos, contact details or private data. Nothing is kept on the server; results live in your browser until you download them. Retention and consent for outreach follow the applicable data-protection law (India's DPDP Act 2023, GDPR where relevant).</p>
+  </details></section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const STAGES = ["Phrase input", "Post discovery", "Commenter extraction", "AI analysis", "Ranking", "Results"];
+let result = null, cfg = {};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function drawStages(state = {}) {
+  $("stages").innerHTML = STAGES.map((s, i) => `<div class="stage ${state[i]?.cls || ""}"><b>${i + 1}</b>${s}<div class="small">${state[i]?.msg || ""}</div></div>`).join("");
+}
+const st = {}; const mark = (i, cls, msg) => { st[i] = {cls, msg}; drawStages(st); };
+
+async function api(path, body) {
+  const r = await fetch(path, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : JSON.stringify(data.detail || data));
+  return data;
+}
+
+function modeNote() {
+  const m = $("mode").value;
+  $("urlbox").classList.toggle("hidden", m !== "supplied");
+  $("modenote").textContent = m === "recorded"
+    ? `Replays the provider's real response for: ${(cfg.recorded_phrases || []).join(", ").replace(/-/g, " ")}. AI analysis and ranking run live.`
+    : cfg.live_available ? "Calls the provider now (costs provider credits)." : "Live provider key is not configured on this deployment, so this mode will report that. Use the recorded run, or run locally with FIRECRAWL_API_KEY.";
+}
+
+function renderPosts(posts, provider) {
+  $("provider").textContent = `Source: ${provider}`;
+  $("posts").innerHTML = posts.map((p, i) => `<div class="post"><b>${i + 1}. <a href="${esc(p.author_url || p.url)}" target="_blank" rel="noopener">${esc(p.author_name || "Unknown author")}</a></b>
+    <span class="meta">${esc((p.date || "").slice(0, 10))} · ${p.reported_comment_count} comments</span><p>${esc(p.snippet)}</p>
+    <a href="${esc(p.url)}" target="_blank" rel="noopener">Open post ↗</a></div>`).join("");
+  $("postsCard").classList.remove("hidden");
+}
+
+function color(s) { return s >= 60 ? "var(--ok)" : s >= 35 ? "var(--warn)" : "#9aa0bd"; }
+
+function renderResults(r) {
+  const idx = Object.fromEntries(r.posts.map((p, i) => [p.url, i + 1]));
+  const s = r.stats;
+  $("stats").textContent = `${s.unique_commenters} unique people from ${s.comments_returned} comments and replies (LinkedIn's counters report ${s.comments_reported_by_linkedin}; the provider returns only comments visible to it, so deleted or restricted ones can be missing). ${s.commenters_on_multiple_posts} commented on more than one post. Models: ${r.method.llm_models.join(", ") || "none"} + ${r.method.embedding_model}.`;
+  $("warnings").innerHTML = r.method.warnings.map(w => `<div class="warn">${esc(w)}</div>`).join("");
+  $("rows").innerHTML = r.commenters.map(c => {
+    const a = c.analysis, b = c.score_breakdown, f = v => v == null ? "n/a" : Math.round(v);
+    return `<tr><td class="rank">${c.rank}</td>
+      <td><a class="name" href="${esc(c.profile_url)}" target="_blank" rel="noopener">${esc(c.name)}</a><div class="small">${esc(c.headline)}</div></td>
+      <td>${esc(a.current_role || "—")}<div class="small">${esc(a.organisation || "")}${a.location ? " · " + esc(a.location) : ""}</div></td>
+      <td>${a.indicators.map(x => `<span class="chip">${esc(x)}</span>`).join("") || '<span class="small">none found</span>'}</td>
+      <td title="LLM ${f(b.llm)} · embedding ${f(b.embedding)} · engagement ${f(b.engagement)}"><span class="score">${c.relevance_score.toFixed(0)}</span>
+        <div class="bar"><i style="width:${c.relevance_score}%;background:${color(c.relevance_score)}"></i></div><div class="small">LLM ${f(b.llm)} · emb ${f(b.embedding)}</div></td>
+      <td>${esc(a.explanation)}</td>
+      <td>${c.post_urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">Post ${idx[u]}</a>`).join(", ")}<div class="small">${c.comments.length} comment${c.comments.length > 1 ? "s" : ""}</div></td></tr>`;
+  }).join("");
+  $("resultsCard").classList.remove("hidden");
+}
+
+function download(name, text, type) {
+  const a = Object.assign(document.createElement("a"), {href: URL.createObjectURL(new Blob([text], {type})), download: name});
+  a.click(); URL.revokeObjectURL(a.href);
+}
+const fileBase = () => (result?.phrase || "run").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
+async function run() {
+  const phrase = $("phrase").value.trim(), mode = $("mode").value;
+  const urls = $("urls").value.split(/\s+/).filter(Boolean);
+  Object.keys(st).forEach(k => delete st[k]); $("error").classList.add("hidden");
+  ["postsCard", "resultsCard"].forEach(id => $(id).classList.add("hidden"));
+  $("go").disabled = true; let stage = 0;
+  try {
+    mark(0, "done", `"${phrase}"`);
+    stage = 1; mark(1, "run", "searching…"); let t = performance.now();
+    const P = await api("/api/posts", {phrase, mode, urls});
+    mark(1, "done", `${P.posts.length} posts · ${((performance.now() - t) / 1000).toFixed(1)}s`); renderPosts(P.posts, P.provider);
+    if (!P.posts.length) throw new Error("No posts with comments matched this phrase.");
+    stage = 2; mark(2, "run", "fetching comments…"); t = performance.now();
+    const C = await api("/api/commenters", {phrase, mode, posts: P.posts});
+    mark(2, "done", `${C.commenters.length} people · ${((performance.now() - t) / 1000).toFixed(1)}s`);
+    stage = 3; mark(3, "run", "embeddings + LLM…"); mark(4, "run", "waiting"); t = performance.now();
+    const A = await api("/api/analyze", {commenters: C.commenters, posts: P.posts});
+    mark(3, "done", `${((performance.now() - t) / 1000).toFixed(1)}s`); mark(4, "done", `top score ${A.commenters[0]?.relevance_score ?? "-"}`);
+    result = {run_id: crypto.randomUUID().slice(0, 12), phrase, mode, provider: P.provider, created_at: new Date().toISOString(),
+              posts: P.posts, commenters: A.commenters, stats: C.stats, method: A.method};
+    renderResults(result); mark(5, "done", "CSV · JSON ready");
+  } catch (e) {
+    mark(stage, "fail", "failed"); $("error").textContent = e.message; $("error").classList.remove("hidden");
+  } finally { $("go").disabled = false; }
+}
+
+$("go").onclick = run;
+$("mode").onchange = modeNote;
+$("json").onclick = () => download(`${fileBase()}.json`, JSON.stringify(result, null, 2), "application/json");
+$("csv").onclick = async () => {
+  const r = await fetch("/api/export.csv", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(result)});
+  download(`${fileBase()}.csv`, await r.text(), "text/csv");
+};
+drawStages();
+fetch("/api/config").then(r => r.json()).then(c => { cfg = c; modeNote(); }).catch(modeNote);
+</script>
+</body>
+</html>
