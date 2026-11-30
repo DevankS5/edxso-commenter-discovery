@@ -49,7 +49,7 @@ class Analysis(BaseModel):
 class RankedCommenter(Commenter):
     rank: int
     relevance_score: float  # 0-100
-    embedding_similarity: float | None = None  # raw cosine vs best persona anchor
+    embedding_similarity: float | None = None  # cosine margin: best persona minus best non-target anchor
     score_breakdown: dict[str, float | None]
     analysis: Analysis
 
