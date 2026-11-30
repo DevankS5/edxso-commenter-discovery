@@ -1,0 +1,4 @@
+{
+  "functions": { "api/index.py": { "maxDuration": 120, "includeFiles": "{discovery,data}/**" } },
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index" }]
+}
