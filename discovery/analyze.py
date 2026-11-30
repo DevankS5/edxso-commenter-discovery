@@ -107,7 +107,7 @@ async def _groq(prompt: str) -> tuple[dict, str]:
     async with httpx.AsyncClient(timeout=90) as c:
         r = await c.post("https://api.groq.com/openai/v1/chat/completions",
                          headers={"Authorization": f"Bearer {_env('GROQ_API_KEY')}"},
-                         json={"model": model, "temperature": 0, "reasoning_effort": "low",
+                         json={"model": model, "temperature": 0, "seed": 7, "reasoning_effort": "low",
                                "response_format": {"type": "json_object"},
                                "messages": [{"role": "system", "content": RUBRIC}, {"role": "user", "content": prompt}]})
     r.raise_for_status()
