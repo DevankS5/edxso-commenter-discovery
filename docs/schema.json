@@ -1,0 +1,342 @@
+{
+  "$defs": {
+    "Analysis": {
+      "properties": {
+        "current_role": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Current Role"
+        },
+        "organisation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Organisation"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Location"
+        },
+        "indicators": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Indicators",
+          "type": "array"
+        },
+        "llm_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Llm Score"
+        },
+        "explanation": {
+          "default": "",
+          "title": "Explanation",
+          "type": "string"
+        }
+      },
+      "title": "Analysis",
+      "type": "object"
+    },
+    "CommentEdge": {
+      "description": "One comment by one person on one post: the traceability link.",
+      "properties": {
+        "post_url": {
+          "title": "Post Url",
+          "type": "string"
+        },
+        "comment_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Comment Url"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "created_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Created At"
+        },
+        "is_reply": {
+          "default": false,
+          "title": "Is Reply",
+          "type": "boolean"
+        },
+        "by_post_author": {
+          "default": false,
+          "title": "By Post Author",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "post_url",
+        "text"
+      ],
+      "title": "CommentEdge",
+      "type": "object"
+    },
+    "Post": {
+      "properties": {
+        "post_id": {
+          "title": "Post Id",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "author_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Author Name"
+        },
+        "author_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Author Url"
+        },
+        "author_headline": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Author Headline"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "snippet": {
+          "default": "",
+          "title": "Snippet",
+          "type": "string"
+        },
+        "reported_comment_count": {
+          "default": 0,
+          "title": "Reported Comment Count",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "post_id",
+        "url"
+      ],
+      "title": "Post",
+      "type": "object"
+    },
+    "RankedCommenter": {
+      "properties": {
+        "member_id": {
+          "title": "Member Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "profile_url": {
+          "title": "Profile Url",
+          "type": "string"
+        },
+        "headline": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Headline"
+        },
+        "comments": {
+          "items": {
+            "$ref": "#/$defs/CommentEdge"
+          },
+          "title": "Comments",
+          "type": "array"
+        },
+        "rank": {
+          "title": "Rank",
+          "type": "integer"
+        },
+        "relevance_score": {
+          "title": "Relevance Score",
+          "type": "number"
+        },
+        "embedding_similarity": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Embedding Similarity"
+        },
+        "score_breakdown": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Score Breakdown",
+          "type": "object"
+        },
+        "analysis": {
+          "$ref": "#/$defs/Analysis"
+        }
+      },
+      "required": [
+        "member_id",
+        "name",
+        "profile_url",
+        "comments",
+        "rank",
+        "relevance_score",
+        "score_breakdown",
+        "analysis"
+      ],
+      "title": "RankedCommenter",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "phrase": {
+      "title": "Phrase",
+      "type": "string"
+    },
+    "mode": {
+      "title": "Mode",
+      "type": "string"
+    },
+    "provider": {
+      "title": "Provider",
+      "type": "string"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    },
+    "posts": {
+      "items": {
+        "$ref": "#/$defs/Post"
+      },
+      "title": "Posts",
+      "type": "array"
+    },
+    "commenters": {
+      "items": {
+        "$ref": "#/$defs/RankedCommenter"
+      },
+      "title": "Commenters",
+      "type": "array"
+    },
+    "stats": {
+      "additionalProperties": true,
+      "title": "Stats",
+      "type": "object"
+    },
+    "method": {
+      "additionalProperties": true,
+      "title": "Method",
+      "type": "object"
+    }
+  },
+  "required": [
+    "run_id",
+    "phrase",
+    "mode",
+    "provider",
+    "created_at",
+    "posts",
+    "commenters",
+    "stats",
+    "method"
+  ],
+  "title": "RunResult",
+  "type": "object"
+}
