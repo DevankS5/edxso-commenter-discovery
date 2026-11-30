@@ -86,7 +86,7 @@ async def embed(texts: list[str]) -> list[list[float]]:
                           "taskType": "SEMANTIC_SIMILARITY", "outputDimensionality": 768} for t in texts]}
     async with httpx.AsyncClient(timeout=60) as c:
         r = await c.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:batchEmbedContents",
-                         params={"key": _env("GEMINI_API_KEY")}, json=body)
+                         headers={"x-goog-api-key": _env("GEMINI_API_KEY")}, json=body)
     r.raise_for_status()
     return [e["values"] for e in r.json()["embeddings"]]
 
@@ -119,7 +119,7 @@ async def _gemini(prompt: str) -> tuple[dict, str]:
     for model in [m.strip() for m in _env("GEMINI_MODELS", "gemini-flash-lite-latest,gemini-flash-latest").split(",") if m.strip()]:
         async with httpx.AsyncClient(timeout=90) as c:
             r = await c.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                             params={"key": _env("GEMINI_API_KEY")},
+                             headers={"x-goog-api-key": _env("GEMINI_API_KEY")},
                              json={"systemInstruction": {"parts": [{"text": RUBRIC}]},
                                    "contents": [{"role": "user", "parts": [{"text": prompt}]}],
                                    "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
