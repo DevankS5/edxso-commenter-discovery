@@ -8,3 +8,6 @@ __pycache__/
 CLAUDE.md
 runs/*
 !runs/k12-b2b-sales.*
+
+.vercel
+.env*
