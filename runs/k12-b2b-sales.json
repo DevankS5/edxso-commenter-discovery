@@ -1,0 +1,704 @@
+{
+  "run_id": "5ae99b26538c",
+  "phrase": "K12 B2B Sales",
+  "mode": "recorded",
+  "provider": "Recorded live run (HarvestAPI LinkedIn API via Firecrawl Alexandria, 2026-11-30)",
+  "created_at": "2026-11-30T14:36:14+00:00",
+  "posts": [
+    {
+      "post_id": "7532294195320020992",
+      "url": "https://www.linkedin.com/posts/abhineet-s-srivastava-6456353b_hiring-institutionalsales-b2bsales-activity-7532294195320020992-v-Rt",
+      "author_name": "Abhineet S. Srivastava",
+      "author_url": "https://www.linkedin.com/in/abhineet-s-srivastava-6456353b",
+      "author_headline": "Vice President @ Potenzial | Institutional Sales, Strategic Planning",
+      "date": "2026-11-28T04:07:59.423Z",
+      "snippet": "🚀 WE ARE HIRING | Institutional Sales Manager – K12 (B2B Sales) 📍 Locations: Mumbai | Pune | Delhi NCR | Thane | Navi Mumbai 💰 CTC: ₹7–9 LPA + Uncapped Performance-Based Incentives Are you a passionate B2B sales professional with strong connections in the K-12 education sector? W",
+      "reported_comment_count": 1
+    },
+    {
+      "post_id": "7531424043606949889",
+      "url": "https://www.linkedin.com/posts/emilia-kruszewska_edtech-activity-7531424043606949889-LYVH",
+      "author_name": "🪄 Emilia Kruszewska",
+      "author_url": "https://www.linkedin.com/in/emilia-kruszewska",
+      "author_headline": "Helping EdTech businesses hire strategically for growth and expansion 📈 | EdTech Talent Magnet 🧲| EdTech Career Coach | MAT Trustee | Mother 🏳️‍🌈 | Surfer🏄 | Tennis player 🎾 | AssocCIPD",
+      "date": "2026-11-25T18:30:19.088Z",
+      "snippet": "I spoke to some amazing #EdTech talent this week. Here are 5 anonymous profiles. Message me for more detail on any of them, or if you need a particular kind of candidate. 1) Account Manager, mid-market EdTech SaaS, EMEA • 300% of quota in year one. 7 years in B2B sales, 4 in EdTe",
+      "reported_comment_count": 1
+    },
+    {
+      "post_id": "7531244005930745856",
+      "url": "https://www.linkedin.com/posts/prateek-korti-0284913a1_hiring-businessdevelopment-bdm-activity-7531244005930745856-OSPf",
+      "author_name": "Prateek Korti",
+      "author_url": "https://www.linkedin.com/in/prateek-korti-0284913a1",
+      "author_headline": "Talent Acquisition Executive at K12 Techno",
+      "date": "2026-11-25T06:34:54.761Z",
+      "snippet": "We’re hiring! 🚀 K12 Techno Services Pvt. Ltd. is looking for Business Development Managers (BDM – B2B) to join our Corporate Sales & Business Development team! 📍 Location: K12, Bengaluru 💼 Experience: 4–7 years 💰 CTC: ₹10–12 LPA 👥 Open Positions: 5 ⏳ Joining: Immediate to 15 days",
+      "reported_comment_count": 1
+    },
+    {
+      "post_id": "7530632591096320000",
+      "url": "https://www.linkedin.com/posts/techsalesjack_techsales-sdr-activity-7530632591096320000-Emmk",
+      "author_name": "Jack Knight ⚔️",
+      "author_url": "https://www.linkedin.com/in/techsalesjack",
+      "author_headline": "100% Success Rate Launching 250+ People into $100K+ Tech Sales Careers | Husband & Father | Romans 1:16",
+      "date": "2026-11-23T14:05:22.105Z",
+      "snippet": "Remote SDR Role Monday 🎯 This week the SWORD Job Board found 416 new remote SDR roles. Here are the top 25 👇 1. GitLab - Remote BDR for SLED: State & EDU Prospects 2. Descope - Remote Sales Development Representative, East Coast 3. Ping Identity - Federal SaaS SDR - Remote, Pipel",
+      "reported_comment_count": 4
+    },
+    {
+      "post_id": "7529596048378515458",
+      "url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+      "author_name": "Chelsea Maude Avirett, Ph.D.",
+      "author_url": "https://www.linkedin.com/in/chelseamaudeavirett",
+      "author_headline": "Founder of Skip, the largest remote job board for EdTech, L&D, and education-adjacent jobs (US-based only)",
+      "date": "2026-11-20T17:26:31.063Z",
+      "snippet": "Median salary range for all jobs this week is $100k-130k. For educators, the median is $90-106k. This is higher than the 0-5 years of experience (that's $75-95k) but it's a slim week for teachers. Half the jobs we posted land in the $115k-150k median range this week. ▶️ Top job c",
+      "reported_comment_count": 20
+    }
+  ],
+  "commenters": [
+    {
+      "member_id": "ACoAAFGg-DoBjUTwt5dgdvqv58eBO_glJDjJ3nU",
+      "name": "Dibyendu Goswami",
+      "profile_url": "https://www.linkedin.com/in/dibyendu-goswami-b0a788322",
+      "headline": "Sales Manager at Chetna Publishing mumbai",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/abhineet-s-srivastava-6456353b_hiring-institutionalsales-b2bsales-activity-7532294195320020992-v-Rt",
+          "comment_url": null,
+          "text": "Interested having experience of 20 years in education publishing industry, interested for delhi region",
+          "created_at": "2026-11-30T13:44:19.218Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 1,
+      "relevance_score": 63.0,
+      "embedding_similarity": 0.0,
+      "score_breakdown": {
+        "llm": 70.0,
+        "embedding": 50.0,
+        "engagement": 50.0
+      },
+      "analysis": {
+        "current_role": "Sales Manager",
+        "organisation": "Chetna Publishing",
+        "location": "Mumbai",
+        "indicators": [
+          "K-12 sales or partnerships",
+          "works with multiple schools"
+        ],
+        "llm_score": 70.0,
+        "explanation": "Headline shows sales manager in education publishing and comment mentions 20 years experience targeting Delhi region, implying multi-school sales."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/abhineet-s-srivastava-6456353b_hiring-institutionalsales-b2bsales-activity-7532294195320020992-v-Rt"
+      ]
+    },
+    {
+      "member_id": "ACoAABJ9zKoB-_sLMMj9r9DCMKJrf7Aa2w-x3CE",
+      "name": "Chelsea Maude Avirett, Ph.D.",
+      "profile_url": "https://www.linkedin.com/in/chelseamaudeavirett",
+      "headline": "Founder of Skip, the largest remote job board for EdTech, L&D, and education-adjacent jobs (US-based only)",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "Diane M Dacchille I'm sorry it's such a tough transition market for you. In general, I hear teachers have an application-to-interview ratio of 1-5%. (Though I haven't run that survey in a little while.) The teachers who have recently told me they found a job have said they were searching anywhere from within six weeks to a year.\n\nOne suggestion I had from a quick glance through your LinkedIn is to break out your school-based administrative roles from your teaching jobs. Right now it's hard to distinguish your accomplishments in each area. Employers want to see evidence of work with adults and programming as well as teaching.\n\nEdited to add: I sent you a DM with specific suggestions.",
+          "created_at": "2026-11-27T13:23:16.602Z",
+          "is_reply": true,
+          "by_post_author": true
+        },
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "Katherine Langley Salesforce does come up in listings, often with trainer (or admin) tasks and, of those, some require no travel at all. (We have a filter to search for travel expectations.) The 1099 part is trickier to assess -- I only have full-time, part-time filters. You can search job descriptions for the word \"contract\" but none of the ones currently open are contract roles.",
+          "created_at": "2026-11-24T14:32:19.405Z",
+          "is_reply": true,
+          "by_post_author": true
+        },
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "Michelle De Beus These jobs are remote EdTech or education non-profit jobs that are explicitly asking for current teachers. Often they will deliver professional learning, implementation, or program management for an outside organization. Unfortunately we as a society pay teachers to teach very little. (Only 10% of teachers who are teaching make six figures.)",
+          "created_at": "2026-11-24T13:10:49.297Z",
+          "is_reply": true,
+          "by_post_author": true
+        },
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "Alesia Strickland What kinds of roles are you targeting now?",
+          "created_at": "2026-11-22T14:22:32.874Z",
+          "is_reply": true,
+          "by_post_author": true
+        },
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "C. Bryan Daugherty We do have some, including Educational non-profits and jobs at EdTech companies to influence public policy. If you have more questions, shoot me a DM or email (first name at website address), and I'm happy to give you more info on what the jobs require. (It would make an interesting newsletter topic if I flesh it out more!)",
+          "created_at": "2026-11-21T13:13:18.470Z",
+          "is_reply": true,
+          "by_post_author": true
+        },
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "Melissa C. & John Hosmer I've been tracking YouScience for a while. I love the Glassdoor ratings but wish salaries were included! Many people in my audience do not apply to jobs that don't have salary transparency. If you do add salaries in the future, let me know, and I'll make sure my paid users see every job you post.",
+          "created_at": "2026-11-21T13:06:52.514Z",
+          "is_reply": true,
+          "by_post_author": true
+        },
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "Jennifer Fall This is only a snippet of the jobs I post but, yes, we are seeing fewer early career roles (across the entire job market, not just our corner). But you have almost 25 years of experience so do have experience that translates into jobs looking for more than 3+ years of experience!",
+          "created_at": "2026-11-20T21:04:11.640Z",
+          "is_reply": true,
+          "by_post_author": true
+        }
+      ],
+      "rank": 2,
+      "relevance_score": 53.4,
+      "embedding_similarity": 0.0558,
+      "score_breakdown": {
+        "llm": 45.0,
+        "embedding": 96.5,
+        "engagement": 0.0
+      },
+      "analysis": {
+        "current_role": "Founder",
+        "organisation": "Skip",
+        "location": null,
+        "indicators": [
+          "education entrepreneur"
+        ],
+        "llm_score": 45.0,
+        "explanation": "Founded a remote job board for EdTech jobs, serving the education sector but not directly influencing school purchases."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z"
+      ]
+    },
+    {
+      "member_id": "ACoAAAF3VJ4ByhrqIiUHtUOUWewUWTIdHm2IA28",
+      "name": "Diane M Dacchille",
+      "profile_url": "https://www.linkedin.com/in/diane-m-dacchille",
+      "headline": "Customer Success Manager | Ed Tech & Saas Specialist | Driving User Adoption Retention & Growth | Expert in Onboarding, Training & Customer Success Strategy | Helping Organizations Maximize Platform ROI",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "I am a 20 year plus veteran teacher. I paid for the SKIP  membership and applied regularly for a couple of months.  Not one job interview came out of it. Unfortunately, I have had to return to teaching. Am I missing something here?",
+          "created_at": "2026-11-27T02:35:02.665Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 3,
+      "relevance_score": 44.0,
+      "embedding_similarity": 0.0021,
+      "score_breakdown": {
+        "llm": 40.0,
+        "embedding": 51.8,
+        "engagement": 50.0
+      },
+      "analysis": {
+        "current_role": "Customer Success Manager",
+        "organisation": null,
+        "location": null,
+        "indicators": [
+          "edtech professional"
+        ],
+        "llm_score": 40.0,
+        "explanation": "Works in EdTech SaaS, but role is support rather than school-level sales or decision-making."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z"
+      ]
+    },
+    {
+      "member_id": "ACoAADza9e0BTwF6bJSTo2T8elt7TnEJOTQvtF0",
+      "name": "Akshat Singh Chauhan,MBA.",
+      "profile_url": "https://www.linkedin.com/in/akshatsinghchauhan",
+      "headline": "Founder & Managing Principal | AYAM Strategies",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/emilia-kruszewska_edtech-activity-7531424043606949889-LYVH",
+          "comment_url": null,
+          "text": "Useful to see these side by side: they're five different ways of selling, not just five seniority levels. Direct mid-market, ministry contracts, channel partners and content licensing each have very different sales cycles and cash timing. For a founder, the strongest fit often depends on which of these the business already runs well.",
+          "created_at": "2026-11-25T20:34:35.003Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 4,
+      "relevance_score": 40.6,
+      "embedding_similarity": 0.0485,
+      "score_breakdown": {
+        "llm": 20.0,
+        "embedding": 90.4,
+        "engagement": 50.0
+      },
+      "analysis": {
+        "current_role": "Founder & Managing Principal",
+        "organisation": "AYAM Strategies",
+        "location": null,
+        "indicators": [],
+        "llm_score": 20.0,
+        "explanation": "Founder title but no evidence the business serves education; comment discusses sales cycles generally."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/emilia-kruszewska_edtech-activity-7531424043606949889-LYVH"
+      ]
+    },
+    {
+      "member_id": "ACoAAA_OeckBxaCAToVEhZLAHOOZsVlHrftz79k",
+      "name": "Melissa C.",
+      "profile_url": "https://www.linkedin.com/in/melissachristiansen3",
+      "headline": "Customer Success | Implementation & Renewals | Former Educator",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "YouScience and  John Hosmer is hiring in the Sales department. Here’s a link to the post with the details. https://www.linkedin.com/posts/youscience_switch-from-cis-360-today-activity-[phone removed]-QSvx?utm_source=share&utm_medium=member_ios&rcm=ACoAAA_OeckBxaCAToVEhZLAHOOZsVlHrftz79k",
+          "created_at": "2026-11-21T00:07:42.509Z",
+          "is_reply": false,
+          "by_post_author": false
+        },
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "Richard Harris  Britney Miles here are some roles that you might be interested in.",
+          "created_at": "2026-11-21T00:04:24.906Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 5,
+      "relevance_score": 36.0,
+      "embedding_similarity": -0.0049,
+      "score_breakdown": {
+        "llm": 30.0,
+        "embedding": 45.9,
+        "engagement": 50.0
+      },
+      "analysis": {
+        "current_role": "Customer Success | Implementation & Renewals",
+        "organisation": null,
+        "location": null,
+        "indicators": [
+          "edtech professional"
+        ],
+        "llm_score": 30.0,
+        "explanation": "Former educator now in customer success for education-related products."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z"
+      ]
+    },
+    {
+      "member_id": "ACoAABokAQwBF9QDX3G_JnTZsyHtZ7Fo_l8ok6A",
+      "name": "Alesia Strickland",
+      "profile_url": "https://www.linkedin.com/in/alesia-strickland-550a60102",
+      "headline": "Attended Central Michigan University",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "I have 3 years of public school and 9 years of community college",
+          "created_at": "2026-11-22T03:10:36.381Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 6,
+      "relevance_score": 32.6,
+      "embedding_similarity": 0.0415,
+      "score_breakdown": {
+        "llm": 10.0,
+        "embedding": 84.6,
+        "engagement": 50.0
+      },
+      "analysis": {
+        "current_role": "Public School & Community College Teacher",
+        "organisation": null,
+        "location": null,
+        "indicators": [
+          "teacher / educator"
+        ],
+        "llm_score": 10.0,
+        "explanation": "Mentions experience in public school and community college teaching."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z"
+      ]
+    },
+    {
+      "member_id": "ACoAADWZ4koBsoGWeM-jkmQEtq8WBFXisvbi9Go",
+      "name": "C. Bryan Daugherty",
+      "profile_url": "https://www.linkedin.com/in/c-bryan-daugherty-1a21bb211",
+      "headline": "Teacher and Advocate working to improve public education nationwide for all students, their parents, and teachers",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "I have looking for an opportunity in government relations and education policy; does your list include those opportunities? I am trying to transition from experienced educator into an advocate to improve public schools.",
+          "created_at": "2026-11-21T00:29:50.616Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 7,
+      "relevance_score": 29.2,
+      "embedding_similarity": 0.025,
+      "score_breakdown": {
+        "llm": 10.0,
+        "embedding": 70.8,
+        "engagement": 50.0
+      },
+      "analysis": {
+        "current_role": "Teacher and Advocate",
+        "organisation": null,
+        "location": null,
+        "indicators": [
+          "teacher / educator"
+        ],
+        "llm_score": 10.0,
+        "explanation": "Self-described teacher moving into advocacy; primary link is teaching."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z"
+      ]
+    },
+    {
+      "member_id": "ACoAAEI4Yl4BOYFXs-2nivZ9WTEntDclopaFwbM",
+      "name": "Michelle De Beus",
+      "profile_url": "https://www.linkedin.com/in/michelle-de-beus-a5209a270",
+      "headline": "Business Education Teacher at Indian Land High School",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "I am sure you are getting correct numbers for average salary, but we have teachers that have been working for more than 20 years and are still not hitting the 6 figure salary.  Annual increases for Teachers in my district are $1500 a year (about 2.7%), roughly $150 a monthly paycheck.  Teachers have yet to get a COLI in the last 6 or more years.",
+          "created_at": "2026-11-24T12:33:38.886Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 8,
+      "relevance_score": 29.0,
+      "embedding_similarity": 0.0239,
+      "score_breakdown": {
+        "llm": 10.0,
+        "embedding": 69.9,
+        "engagement": 50.0
+      },
+      "analysis": {
+        "current_role": "Business Education Teacher",
+        "organisation": "Indian Land High School",
+        "location": null,
+        "indicators": [
+          "teacher / educator"
+        ],
+        "llm_score": 10.0,
+        "explanation": "Teacher role at a single K-12 school."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z"
+      ]
+    },
+    {
+      "member_id": "ACoAAEqKg1oBwaInQ1AG1pLr6XUVQnw6HudAdV8",
+      "name": "Rutuja Mahadik ( Lead Generation)",
+      "profile_url": "https://www.linkedin.com/in/rutuja-mahadik-lead-generation-b8a9a12aa",
+      "headline": "I help B2B SaaS & AI companies generate 20–30 qualified leads/month on autopilot using AI-powered systems $0 ad spend | founder @SED | Lead Generation | Appointment Settler | Market Research GTM Expert ✔️",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/techsalesjack_techsales-sdr-activity-7530632591096320000-Emmk",
+          "comment_url": null,
+          "text": "How do you decide which roles make the top 25 cut each week?",
+          "created_at": "2026-11-23T17:25:53.680Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 9,
+      "relevance_score": 18.6,
+      "embedding_similarity": 0.0055,
+      "score_breakdown": {
+        "llm": 0.0,
+        "embedding": 54.6,
+        "engagement": 50.0
+      },
+      "analysis": {
+        "current_role": "Founder",
+        "organisation": "SED",
+        "location": null,
+        "indicators": [],
+        "llm_score": 0.0,
+        "explanation": "Founder of B2B SaaS/AI lead-gen firm, not education-focused."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/techsalesjack_techsales-sdr-activity-7530632591096320000-Emmk"
+      ]
+    },
+    {
+      "member_id": "ACoAAArXHJgB6AvDB9eUFvQPcpfA5uW_3xzx6QY",
+      "name": "Katherine Langley",
+      "profile_url": "https://www.linkedin.com/in/katherinelangley-salesforceadmin",
+      "headline": "Salesforce Platform Owner | Business Analysis, Process Design, Administration & Instruction",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "Do you ever find Salesforce instructor fully remote, 1099? That's what I'm experienced in.",
+          "created_at": "2026-11-24T13:38:56.402Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 10,
+      "relevance_score": 18.0,
+      "embedding_similarity": 0.0023,
+      "score_breakdown": {
+        "llm": 0.0,
+        "embedding": 51.9,
+        "engagement": 50.0
+      },
+      "analysis": {
+        "current_role": "Salesforce Platform Owner",
+        "organisation": null,
+        "location": null,
+        "indicators": [],
+        "llm_score": 0.0,
+        "explanation": "No education-related evidence."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z"
+      ]
+    },
+    {
+      "member_id": "ACoAAGzviMQBspeFt4XD0jjcEu3wH8CPLN-A0q4",
+      "name": "Jennifer Fall",
+      "profile_url": "https://www.linkedin.com/in/jennifer-fall-6840a4430",
+      "headline": "Learning | Organization • Customer Experience • Data • Problem-Solving • Communication • Creating Effective Systems | 25+ Years of Experience",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z",
+          "comment_url": null,
+          "text": "Everything always expects 3+ years of experience.  😖",
+          "created_at": "2026-11-20T20:57:00.614Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 11,
+      "relevance_score": 15.1,
+      "embedding_similarity": 0.0124,
+      "score_breakdown": {
+        "llm": 0.0,
+        "embedding": 60.3,
+        "engagement": 0.0
+      },
+      "analysis": {
+        "current_role": "Learning & Organization Specialist",
+        "organisation": null,
+        "location": null,
+        "indicators": [],
+        "llm_score": 0.0,
+        "explanation": "No clear education or school-level influence indicated."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/chelseamaudeavirett_median-salary-range-for-all-jobs-this-week-activity-7529596048378515458-Qx0Z"
+      ]
+    },
+    {
+      "member_id": "ACoAACfHt9UBnLaZ-xeAj-EulIyt8ncgriSAWjk",
+      "name": "Jack Knight ⚔️",
+      "profile_url": "https://www.linkedin.com/in/techsalesjack",
+      "headline": "100% Success Rate Launching 250+ People into $100K+ Tech Sales Careers | Husband & Father | Romans 1:16",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/techsalesjack_techsales-sdr-activity-7530632591096320000-Emmk",
+          "comment_url": null,
+          "text": "Here is the SWORD Job Board with this week's fully remote US SDR roles (updated weekly): https://swordadvisory.com/job-board?utm_source=linkedin&utm_medium=organic&utm_campaign=fake-tweet&utm_content=112326-remote-role-monday",
+          "created_at": "2026-11-23T14:06:59.938Z",
+          "is_reply": false,
+          "by_post_author": true
+        }
+      ],
+      "rank": 12,
+      "relevance_score": 11.2,
+      "embedding_similarity": -0.0064,
+      "score_breakdown": {
+        "llm": 0.0,
+        "embedding": 44.7,
+        "engagement": 0.0
+      },
+      "analysis": {
+        "current_role": "Career Coach",
+        "organisation": null,
+        "location": null,
+        "indicators": [],
+        "llm_score": 0.0,
+        "explanation": "Focus on tech sales careers, no school or education link."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/techsalesjack_techsales-sdr-activity-7530632591096320000-Emmk"
+      ]
+    },
+    {
+      "member_id": "ACoAADgCDPkBZ1SS4o6hMGTYlymtXjdj6tzgsIA",
+      "name": "Marina Khalil",
+      "profile_url": "https://www.linkedin.com/in/marinaekhalil",
+      "headline": "Business Development Professional Manager, Senior Account Executive, HR Manager, Cross-Border Growth & Client Partnerships",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/techsalesjack_techsales-sdr-activity-7530632591096320000-Emmk",
+          "comment_url": null,
+          "text": "Do they hire candidates located in Egypt?",
+          "created_at": "2026-11-28T08:14:48.261Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 13,
+      "relevance_score": 0.9,
+      "embedding_similarity": -0.0558,
+      "score_breakdown": {
+        "llm": 0.0,
+        "embedding": 3.5,
+        "engagement": 0.0
+      },
+      "analysis": {
+        "current_role": "Business Development Professional Manager",
+        "organisation": null,
+        "location": null,
+        "indicators": [],
+        "llm_score": 0.0,
+        "explanation": "No evidence of work with schools or education sector."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/techsalesjack_techsales-sdr-activity-7530632591096320000-Emmk"
+      ]
+    },
+    {
+      "member_id": "ACoAACwHQ6UBTzYNTS-tmerwZG6QmBI0E120uIo",
+      "name": "Joseph Okiche",
+      "profile_url": "https://www.linkedin.com/in/josephokiche-contentwriter",
+      "headline": "Sales Development Representative (SDR) | Outbound Prospecting, Cold Calling & Lead Qualification | LinkedIn Sales Navigator & Apollo | Open to Remote",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/techsalesjack_techsales-sdr-activity-7530632591096320000-Emmk",
+          "comment_url": null,
+          "text": "More Sales, More revenue",
+          "created_at": "2026-11-26T20:29:43.054Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 14,
+      "relevance_score": 0.5,
+      "embedding_similarity": -0.0576,
+      "score_breakdown": {
+        "llm": 0.0,
+        "embedding": 2.0,
+        "engagement": 0.0
+      },
+      "analysis": {
+        "current_role": "Sales Development Representative (SDR)",
+        "organisation": null,
+        "location": null,
+        "indicators": [],
+        "llm_score": 0.0,
+        "explanation": "Role is generic sales prospecting with no education focus."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/techsalesjack_techsales-sdr-activity-7530632591096320000-Emmk"
+      ]
+    },
+    {
+      "member_id": "ACoAAEnIeFsB-hAtYxdGYf6fs9sx2Va2GWybX-4",
+      "name": "Venkata Ajay Chowdary Sakhamuri",
+      "profile_url": "https://www.linkedin.com/in/venkata-ajay-chowdary-sakhamuri-87768a2a6",
+      "headline": "Aspiring Talent Acquisition Executive | KLU ’25 Graduate | Recruitment, Candidate Screening & HR Operations | Excel & Power BI",
+      "comments": [
+        {
+          "post_url": "https://www.linkedin.com/posts/prateek-korti-0284913a1_hiring-businessdevelopment-bdm-activity-7531244005930745856-OSPf",
+          "comment_url": null,
+          "text": "#CFBR",
+          "created_at": "2026-11-25T06:37:06.575Z",
+          "is_reply": false,
+          "by_post_author": false
+        }
+      ],
+      "rank": 15,
+      "relevance_score": 0.0,
+      "embedding_similarity": -0.0619,
+      "score_breakdown": {
+        "llm": 0.0,
+        "embedding": 0.0,
+        "engagement": 0.0
+      },
+      "analysis": {
+        "current_role": "Aspiring Talent Acquisition Executive",
+        "organisation": null,
+        "location": null,
+        "indicators": [],
+        "llm_score": 0.0,
+        "explanation": "No education-related role or influence evident."
+      },
+      "post_urls": [
+        "https://www.linkedin.com/posts/prateek-korti-0284913a1_hiring-businessdevelopment-bdm-activity-7531244005930745856-OSPf"
+      ]
+    }
+  ],
+  "stats": {
+    "comments_returned": 22,
+    "comments_reported_by_linkedin": 27,
+    "unique_commenters": 15,
+    "skipped_non_person_comments": 0,
+    "commenters_on_multiple_posts": 0
+  },
+  "method": {
+    "llm_models": [
+      "groq:openai/gpt-oss-120b"
+    ],
+    "embedding_model": "gemini-embedding-001",
+    "weights": {
+      "llm": 0.65,
+      "embedding": 0.25,
+      "engagement": 0.1
+    },
+    "embedding_margin_band": [
+      -0.06,
+      0.06
+    ],
+    "personas": [
+      "Independent school education consultant or advisor who works with many K-12 schools on academics, admissions, compliance or growth.",
+      "Former school principal, headmaster or vice principal now advising, training or mentoring other schools.",
+      "School director, owner, founder or trustee of a K-12 school or a chain of schools, responsible for purchasing decisions.",
+      "Education entrepreneur or edtech founder whose company partners with or sells to K-12 schools and school groups.",
+      "School network professional, academic coordinator or K-12 partnerships manager with relationships with principals and school decision-makers across many schools."
+    ],
+    "non_target_anchors": [
+      "Generic B2B SaaS or tech sales representative with no connection to schools or education.",
+      "Job seeker or recent graduate asking about open roles in any industry.",
+      "Corporate recruiter or HR professional hiring for non-education companies."
+    ],
+    "indicators": [
+      "education consultant / advisor",
+      "current or former principal",
+      "school director / owner / trustee",
+      "education entrepreneur",
+      "school network / chain professional",
+      "works with multiple schools",
+      "access to school decision-makers",
+      "K-12 sales or partnerships",
+      "teacher / educator",
+      "edtech professional"
+    ],
+    "warnings": []
+  }
+}
