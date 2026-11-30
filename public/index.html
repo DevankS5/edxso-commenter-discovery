@@ -5,42 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EDXSO · LinkedIn Commenter Discovery</title>
 <style>
-:root{--bg:#f6f7fb;--card:#fff;--ink:#14172b;--mute:#5d6280;--line:#e4e6f0;--brand:#3b4bdb;--brand-soft:#eef0ff;--ok:#18865a;--warn:#b25b00;--bad:#c0392b;
---r-card:18px;--r-ctl:12px;--r-chip:999px;--shadow:0 1px 2px rgba(20,23,43,.04),0 8px 24px rgba(20,23,43,.06)}
-*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
-main{max-width:1180px;margin:0 auto;padding:28px 20px 60px}
-h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}h2{font-size:18px;margin:0 0 12px}.sub{color:var(--mute);margin:0 0 22px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:20px;margin-bottom:18px}
-.row{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.field{display:flex;flex-direction:column;gap:6px;flex:1;min-width:200px}
-label{font-size:12px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+:root{--bg:#f3f0e8;--paper:#fbfaf6;--ink:#1d1b16;--mute:#6f6a5f;--line:#e0d9ca;--accent:#1f5c4a;--accent-soft:#e3eee8;--amber:#a2621a;--bad:#a63a2a;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--r-card:14px;--r-ctl:10px}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}a:hover{border-color:currentColor}
+main{max-width:1160px;margin:0 auto;padding:44px 24px 80px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 10px}
+h1{font:400 40px/1.1 var(--serif);margin:0 0 10px;letter-spacing:-.015em}h2{font:400 22px/1.2 var(--serif);margin:0 0 14px}
+.sub{color:var(--mute);margin:0 0 30px;max-width:640px;font-size:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-card);padding:22px 24px;margin-bottom:20px}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:end}.field{display:flex;flex-direction:column;gap:6px;flex:1;min-width:200px}
+label{font-size:12px;font-weight:600;color:var(--mute)}
 input,select,textarea{font:inherit;padding:11px 13px;border:1px solid var(--line);border-radius:var(--r-ctl);background:#fff;color:var(--ink)}
-textarea{min-height:92px;resize:vertical;width:100%}input:focus,select:focus,textarea:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
-button{font:inherit;font-weight:600;padding:11px 20px;border-radius:var(--r-ctl);border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer}
-button.ghost{background:#fff;color:var(--brand)}button:disabled{opacity:.5;cursor:default}
-.note{font-size:13px;color:var(--mute);margin-top:10px}
-.stages{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
-.stage{border:1px solid var(--line);border-radius:var(--r-ctl);padding:10px;font-size:13px;background:#fff}
-.stage b{display:block;font-size:12px;color:var(--mute)}.stage.run{border-color:var(--brand);background:var(--brand-soft)}.stage.done{border-color:#bfe5d2;background:#f0faf5}.stage.fail{border-color:#f0c4be;background:#fdf2f0}
-.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
-.post{border:1px solid var(--line);border-radius:14px;padding:12px;font-size:13px;display:flex;flex-direction:column;gap:6px}
-.post .meta{color:var(--mute);font-size:12px}.post p{margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}th{text-align:left;font-size:12px;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line)}
-td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}
-.rank{font-weight:700;color:var(--mute)}.name{font-weight:600}.small{font-size:12px;color:var(--mute)}
-.chip{display:inline-block;font-size:11px;padding:2px 9px;border-radius:var(--r-chip);background:var(--brand-soft);color:var(--brand);margin:2px 4px 2px 0}
-.score{font-weight:700;font-size:16px}.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:4px 0;width:90px}.bar i{display:block;height:100%;border-radius:99px}
-.toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}
-.warn{background:#fff7ec;border:1px solid #f3d4ad;color:var(--warn);border-radius:var(--r-ctl);padding:10px 12px;font-size:13px;margin-bottom:12px}
-.err{background:#fdf2f0;border:1px solid #f0c4be;color:var(--bad);border-radius:var(--r-ctl);padding:10px 12px;font-size:14px}
-details{font-size:14px}summary{cursor:pointer;font-weight:600}.hidden{display:none}
-@media (max-width:760px){.stages{grid-template-columns:repeat(3,1fr)}td:nth-child(3),th:nth-child(3){display:none}}
+textarea{min-height:92px;resize:vertical;width:100%}input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+button{font:inherit;font-weight:600;padding:11px 22px;border-radius:var(--r-ctl);border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button:hover{background:var(--accent);border-color:var(--accent)}button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}button.ghost:hover{border-color:var(--ink);background:transparent}
+button:disabled{opacity:.45;cursor:default}.note{font-size:13px;color:var(--mute);margin:12px 0 0}
+.stages{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;counter-reset:s}
+.stage{border-top:3px solid var(--line);padding-top:10px;font-size:13px;font-weight:600}
+.stage b{display:none}.stage::before{counter-increment:s;content:"0" counter(s);display:block;font:400 13px var(--serif);color:var(--mute)}
+.stage .small{font-weight:400}.stage.run{border-color:var(--amber)}.stage.done{border-color:var(--accent)}.stage.fail{border-color:var(--bad)}
+.stage.run{animation:pulse 1.2s ease-in-out infinite}@keyframes pulse{50%{opacity:.55}}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0;border-top:1px solid var(--line)}
+.post{padding:14px 16px 14px 0;font-size:13px;display:flex;flex-direction:column;gap:6px;border-bottom:1px solid var(--line)}
+.post .meta{color:var(--mute);font-size:12px}.post p{margin:0;color:#3d3a33;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600;padding:10px;border-bottom:1px solid var(--ink)}
+td{padding:14px 10px;border-bottom:1px solid var(--line);vertical-align:top}tbody tr:hover{background:#f6f3ec}td:nth-child(5){white-space:nowrap}
+.rank{font:400 24px/1 var(--serif);color:var(--mute)}tbody tr:nth-child(-n+3) .rank{color:var(--accent)}
+.name{font-weight:600;color:var(--ink)}.small{font-size:12px;color:var(--mute)}
+.chip{display:inline-block;font-size:11px;padding:1px 7px;border:1px solid var(--line);border-radius:6px;color:#3d3a33;margin:2px 4px 2px 0;background:#fff}
+.score{font:400 26px/1 var(--serif)}.bar{height:3px;border-radius:2px;background:var(--line);overflow:hidden;margin:6px 0;width:80px}.bar i{display:block;height:100%}
+.toolbar{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;margin-bottom:8px}
+.warn{border-left:3px solid var(--amber);background:#f8efe2;padding:10px 12px;font-size:13px;margin-bottom:12px;border-radius:0 var(--r-ctl) var(--r-ctl) 0}
+.err{border-left:3px solid var(--bad);background:#f7e7e3;color:var(--bad);padding:10px 14px;font-size:14px;margin-bottom:20px;border-radius:0 var(--r-ctl) var(--r-ctl) 0}
+details{font-size:14px;color:#3d3a33}details p{max-width:760px}summary{cursor:pointer;font:400 18px var(--serif);color:var(--ink)}.hidden{display:none}
+@media (max-width:760px){h1{font-size:30px}.stages{grid-template-columns:repeat(3,1fr)}td:nth-child(3),th:nth-child(3),td:nth-child(6),th:nth-child(6){display:none}}
 </style>
 </head>
 <body>
 <main>
-  <h1>LinkedIn Commenter Discovery</h1>
-  <p class="sub">Phrase → 5 recent LinkedIn posts → everyone who commented → AI-ranked by relevance to EDXSO's school-network outreach.</p>
+  <p class="kicker">EDXSO · School network outreach</p>
+  <h1>Who is talking about this, and who matters?</h1>
+  <p class="sub">Give a phrase. The tool finds the five newest LinkedIn posts that use it, collects everyone who commented, and ranks them by how close they sit to the people who influence schools.</p>
 
   <section class="card">
     <div class="row">
@@ -60,10 +66,10 @@ details{font-size:14px}summary{cursor:pointer;font-weight:600}.hidden{display:no
   <section class="card"><div class="stages" id="stages"></div></section>
   <div id="error" class="err hidden"></div>
 
-  <section class="card hidden" id="postsCard"><h2>Stage 2 · Posts</h2><p class="small" id="provider"></p><div class="posts" id="posts"></div></section>
+  <section class="card hidden" id="postsCard"><h2>The five posts</h2><p class="small" id="provider"></p><div class="posts" id="posts"></div></section>
 
   <section class="card hidden" id="resultsCard">
-    <div class="toolbar"><h2 style="margin:0">Stages 3-6 · Ranked commenters</h2>
+    <div class="toolbar"><h2 style="margin:0">The people, ranked</h2>
       <div><button class="ghost" id="csv">Download CSV</button> <button class="ghost" id="json">Download JSON</button></div></div>
     <p class="small" id="stats"></p><div id="warnings"></div>
     <table><thead><tr><th>#</th><th>Person</th><th>Role · organisation · location</th><th>School-ecosystem indicators</th><th>Score</th><th>Why</th><th>Commented on</th></tr></thead><tbody id="rows"></tbody></table>
@@ -110,7 +116,7 @@ function renderPosts(posts, provider) {
   $("postsCard").classList.remove("hidden");
 }
 
-function color(s) { return s >= 60 ? "var(--ok)" : s >= 35 ? "var(--warn)" : "#9aa0bd"; }
+function color(s) { return s >= 60 ? "var(--accent)" : s >= 35 ? "var(--amber)" : "#b8b1a2"; }
 
 function renderResults(r) {
   const idx = Object.fromEntries(r.posts.map((p, i) => [p.url, i + 1]));
@@ -122,7 +128,7 @@ function renderResults(r) {
     return `<tr><td class="rank">${c.rank}</td>
       <td><a class="name" href="${esc(c.profile_url)}" target="_blank" rel="noopener">${esc(c.name)}</a><div class="small">${esc(c.headline)}</div></td>
       <td>${esc(a.current_role || "—")}<div class="small">${esc(a.organisation || "")}${a.location ? " · " + esc(a.location) : ""}</div></td>
-      <td>${a.indicators.map(x => `<span class="chip">${esc(x)}</span>`).join("") || '<span class="small">none found</span>'}</td>
+      <td>${a.indicators.map(x => `<span class="chip">${esc(x)}</span>`).join("") || '<span class="small">—</span>'}</td>
       <td title="LLM ${f(b.llm)} · embedding ${f(b.embedding)} · engagement ${f(b.engagement)}"><span class="score">${c.relevance_score.toFixed(0)}</span>
         <div class="bar"><i style="width:${c.relevance_score}%;background:${color(c.relevance_score)}"></i></div><div class="small">LLM ${f(b.llm)} · emb ${f(b.embedding)}</div></td>
       <td>${esc(a.explanation)}</td>
