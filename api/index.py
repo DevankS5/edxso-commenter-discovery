@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+import httpx  # noqa: E402
 from fastapi import FastAPI, HTTPException  # noqa: E402
 from fastapi.responses import FileResponse, PlainTextResponse  # noqa: E402
 from pydantic import BaseModel, Field  # noqa: E402
@@ -43,8 +44,10 @@ async def guarded(coro):
         return await coro
     except ProviderError as e:
         raise HTTPException(400, str(e))
-    except Exception as e:  # upstream outage or quota: say so instead of a bare 500
-        raise HTTPException(502, f"{type(e).__name__}: {e}")
+    except httpx.HTTPStatusError as e:  # say which upstream failed and how, never echo its body or URL
+        raise HTTPException(502, f"Upstream {e.request.url.host} returned HTTP {e.response.status_code}")
+    except Exception as e:
+        raise HTTPException(502, f"Upstream service unavailable ({type(e).__name__})")
 
 
 @app.get("/api/config")
