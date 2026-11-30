@@ -34,3 +34,10 @@ def test_canonical_profile_and_redaction():
     assert canonical_profile("https://in.linkedin.com/in/Some-One/?miniProfileUrn=x") == "https://www.linkedin.com/in/some-one"
     assert redact("mail me at a.b@x.co or +91 98765 43210") == "mail me at [email removed] or [phone removed]"
     assert redact("20 years in publishing") == "20 years in publishing"
+
+
+def test_score_fusion_reweights_missing_signals():
+    from discovery.analyze import fuse, scale_similarity
+    assert fuse({"llm": 80, "embedding": 40, "engagement": 0}) == round(0.65 * 80 + 0.25 * 40, 1)
+    assert fuse({"llm": None, "embedding": 60, "engagement": 0}) == round(0.25 * 60 / 0.35, 1)  # LLM down
+    assert scale_similarity(-1) == 0 and scale_similarity(1) == 100 and scale_similarity(0) == 50
