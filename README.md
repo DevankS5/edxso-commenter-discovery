@@ -40,8 +40,9 @@ Three modes, same pipeline:
 | **Live** | Calls the provider now for any phrase | `FIRECRAWL_API_KEY` |
 | **My own post URLs** | Fetches comments for up to 5 URLs you paste (the brief's "supplied URLs" path) | `FIRECRAWL_API_KEY` |
 
-Stages 4-6 (embeddings, LLM, ranking) always run live. The public deployment has no Firecrawl key, to avoid
-anyone spending provider credits; the two live modes say so instead of failing silently.
+Stages 4-6 (embeddings, LLM, ranking) always run live. The public deployment has a Firecrawl key configured
+for review, so live and supplied-URL modes call the provider (and spend its credits). `GET /api/config` reports
+`live_available`; a deployment without the key says so in those modes instead of failing silently.
 
 ## How ranking works
 
